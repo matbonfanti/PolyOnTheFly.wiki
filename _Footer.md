@@ -1,1 +1,1 @@
-Ciao
+PolyOnTheFly is a project by [Matteo Bonfanti](mailto:matteo.bonfanti@unimi.it) @ [CDGT Group](http://users.unimi.it/cdtg/index.php?page=members&personale=bonfanti/)
