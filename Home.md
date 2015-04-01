@@ -9,5 +9,8 @@ PolyOnTheFly is a Molecular Dynamics code (MD) written in FORTRAN 90/95.
 * Integrated with [SIESTA](http://www.icmab.es/siesta/) and [DFTB+](http://www.dftb-plus.info/) for on-the-fly computation of the forces
 * MPI parallelization over the trajectories
 
+### Testing
+A list of tests and the relative results are listed in the page [[Tests]].
+
 ### Acknowledgments
 We thanks CINECA for the support in developing the MPI parallelization (project Si-RPMD within the LISA initiative)
