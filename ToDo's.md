@@ -8,6 +8,8 @@
 * in case of RPMD, speed up equilibration with initial gyration radius of
   free ring polymer
 * include minimization of the potential and hessian computation
+* switch on langevin fluctuation/relaxation for given atoms during the 
+  dynamical run
 
 ### Necessary fixes
 * normal termination of the MPI execution in case of error
