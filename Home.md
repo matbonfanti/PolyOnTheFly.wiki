@@ -2,7 +2,7 @@ Welcome to the PolyOnTheFly wiki!
 
 PolyOnTheFly is a Molecular Dynamics code (MD) written in FORTRAN 90/95.
 
-### Capabilities
+### General Capabilities
 * Ring Polymer Molecular Dynamics
 * Equilibration with Langevin Dynamics 
 * Symplectic propagators: [Velocity-Verlet](http://en.wikipedia.org/wiki/Verlet_integration#Velocity_Verlet), [Vanden-Eijnden Ciccotti Integrator](http://dx.doi.org/10.1016/j.cplett.2006.07.086), [Path Integral Langevin Equation (PILE)](http://dx.doi.org/10.1063/1.3489925)
