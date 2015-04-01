@@ -12,5 +12,9 @@ PolyOnTheFly is a Molecular Dynamics code (MD) written in FORTRAN 90/95.
 ### Testing
 A list of tests and the relative results are listed in the page [[Tests]].
 
+### To Do's and Updates
+Planned improvements are listed in the [[ToDo's]] page, while the realized modifications -
+along with the corresponding git commit - are described in the page [[Updates]].
+
 ### Acknowledgments
 We thanks CINECA for the support in developing the MPI parallelization (project Si-RPMD within the LISA initiative)
